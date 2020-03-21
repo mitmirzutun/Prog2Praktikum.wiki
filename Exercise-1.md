@@ -34,5 +34,5 @@ draws the game bord onto the console with enumeration of the columns above and b
 _toString()_ -  __public String__  
 returns the String representation of the game
 
-_winner()_ - __private String__
+_winner()_ - __private String__  
 returns the Winner or if it's a tie
