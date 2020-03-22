@@ -37,5 +37,5 @@ gibt die Stringrersäsentation zurück
 _winner()_ - __private String__  
 Gibt den Gewinner oder ein Unentschieden zurück
 
-Wieso wir das nicht objektorientiert gelöst haben?__
+_Wieso wir das nicht objektorientiert gelöst haben?__
 Wieso sollten wir.
