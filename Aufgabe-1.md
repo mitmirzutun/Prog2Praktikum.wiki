@@ -17,10 +17,10 @@ Notiert, ob Spieler 1 gerade am Zug ist
 _gameEnded_ - __private boolean__, initialized with false  
 Notiert ob das Spiel bereits gewonnen ist. Es ended wenn ein Spieler gewonnen hat oder kein Spieler mehr Tokens setzen kann.
 
-##Konstruktor
+## Konstruktor
 Default Java constructor
 
-##Funktionen
+## Funktionen
 _start()_ throws Exception - __public void__  
 Initialisiert das Spiel und startet es
 
